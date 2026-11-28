@@ -21,7 +21,3 @@ To understand how it works, check these files:
 * MJx0, [AndKittyInjector](https://github.com/MJx0/AndKittyInjector) (library injector)
 * [Keystone](https://github.com/keystone-engine/keystone) (assembler used by KittyMemory)
 * Chainfire / evilsocket, [inject library framework](https://github.com/Chainfire/inject-hook-cflumen) (original project)
-* [Kmods](https://github.com/kp7742) (socket)
-* Mr Any Gamer (root/Magisk injection fix help)
-* [Ioopen](https://github.com/Ioopen) (higher Android version fix)
-* RAUNAK MODS (help with phone modding and testing the template in AIDE)
