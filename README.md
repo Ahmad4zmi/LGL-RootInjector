@@ -6,6 +6,10 @@ Android Mod Injector Is Mod Menu Injector For Rooted Device & Virtual Device. Ma
   </p>
 
 
+## About This Rework
+
+This project is a rework of the LGL-based [NepMods Android-Mod-Inject](https://github.com/NepMods/Android-Mod-Inject) injector.
+
 <H1> How It Works? </h1>
 <p> It Have 2 CPP Library, One is Called Client and One Server. basically The server Library is Injected Inside game and All hacks Are controlled By The Client library, Client library is Connected with java, so it is easy to Control Mods.</p>
 
@@ -92,11 +96,21 @@ You can Simply Make Mod Like LGL Android Mod Menu 2.9
 9. Fixed On Higher Android Versions
 ```
 
-<H3>Credits</h3>
-Making Project: Nepmods (https://GitHub.com/nepmods)<br>
-*Inject Lib Framework : Chainfire/evilsocket : https://github.com/Chainfire/inject-hook-cflumen<br>
-*Mod Template : LGLTeam : https://github.com/LGLTeam/Android-Mod-Menu<br>
-*Socket: Kmods : https://github.com/kp7742<br>
-*Help To Inject Fix On Root/Magisk: Mr Any Gamer<br>
-Fixed In Higher Android: https://github.com/Ioopen
+## Credits
 
+### This rework
+* Based on NepMods Android-Mod-Inject: https://github.com/NepMods/Android-Mod-Inject
+
+### Libraries
+* KittyMemory (memory patching and utilities) by MJx0: https://github.com/MJx0/KittyMemory
+* Dobby (hook framework) by jmpews: https://github.com/jmpews/Dobby
+* AndKittyInjector (library injector) by MJx0: https://github.com/MJx0/AndKittyInjector
+* Keystone (assembler used by KittyMemory): https://github.com/keystone-engine/keystone
+
+### Original project
+* Making Project: Nepmods (https://GitHub.com/nepmods)
+* Inject Lib Framework : Chainfire/evilsocket : https://github.com/Chainfire/inject-hook-cflumen
+* Mod Template : LGLTeam : https://github.com/LGLTeam/Android-Mod-Menu
+* Socket: Kmods : https://github.com/kp7742
+* Help To Inject Fix On Root/Magisk: Mr Any Gamer
+* Fixed In Higher Android: https://github.com/Ioopen

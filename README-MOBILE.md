@@ -2,6 +2,8 @@
 
 **BEST VIEWED ON MOBILE!**
 
+> This project is a rework of the LGL-based [NepMods Android-Mod-Inject](https://github.com/NepMods/Android-Mod-Inject) injector. The guide below comes from the LGL Android Mod Menu template.
+
 # Quick links
 - [Prerequisites](https://github.com/LGLTeam/Android-Mod-Menu/blob/master/README.md#prerequisites)
 - [What you need](#what-you-need)
@@ -256,5 +258,12 @@ AIDE has a lot of compatibility issues, you need to research a lot and do some t
 See: https://github.com/LGLTeam/Android-Mod-Menu#faq
 
 # Credits/Acknowledgements
+
+* NepMods, Android-Mod-Inject (base of this rework): https://github.com/NepMods/Android-Mod-Inject
+* LGLTeam, Android Mod Menu template: https://github.com/LGLTeam/Android-Mod-Menu
+* KittyMemory (memory patching and utilities) by MJx0: https://github.com/MJx0/KittyMemory
+* Dobby (hook framework) by jmpews: https://github.com/jmpews/Dobby
+* AndKittyInjector (library injector) by MJx0: https://github.com/MJx0/AndKittyInjector
+* Keystone (assembler used by KittyMemory): https://github.com/keystone-engine/keystone
 
 * RAUNAK MODS for help in modding games via phone, and testing the template in AIDE
